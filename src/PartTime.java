@@ -4,6 +4,6 @@ public class PartTime {
         int fulltime = 8;
         int parttime = 8;
         System.out.println("Wagesperhour "+ parttime);
-        System.out.println("Wagesperhour "+ fulltime);
+        System.out.println("Wagesperhour "+g fulltime);
     }
 }
